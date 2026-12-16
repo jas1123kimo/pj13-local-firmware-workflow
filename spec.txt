@@ -1,0 +1,5 @@
+SIM-B / R2 (fictional host exercise)
+Maximum page program time: 1.25 ms
+Maximum block erase time: 4.01 ms
+Timer resolution: 20 us/tick. Round each timeout up to the next whole tick
+if fractional. Use exact values when divisible. No additional margin.

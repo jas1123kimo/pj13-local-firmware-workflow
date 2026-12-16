@@ -1,0 +1,29 @@
+{
+  "mode": "retry",
+  "model": "",
+  "status": "READY_FOR_REVIEW",
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "build_and_test",
+      "raw": "{\"program_ticks\": 62, \"erase_ticks\": 200}",
+      "values": {
+        "program_ticks": 62,
+        "erase_ticks": 200
+      },
+      "passed": false,
+      "log": "program target_us=1250 actual_us=1240 FAIL\nerase target_us=4010 actual_us=4000 FAIL\n"
+    },
+    {
+      "attempt": 2,
+      "stage": "build_and_test",
+      "raw": "{\"program_ticks\": 63, \"erase_ticks\": 201}",
+      "values": {
+        "program_ticks": 63,
+        "erase_ticks": 201
+      },
+      "passed": true,
+      "log": "program target_us=1250 actual_us=1260 PASS\nerase target_us=4010 actual_us=4020 PASS\n"
+    }
+  ]
+}
